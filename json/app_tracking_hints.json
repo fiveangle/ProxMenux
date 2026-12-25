@@ -4145,6 +4145,14 @@
     "repo": "schlagmichdoch/PairDrop",
     "tag_regex": "v?(\\d+\\.\\d+\\.\\d+)"
   },
+  "pancakeslicer": {
+    "file_path": "/root/.pancakeslicer",
+    "file_regex": "(?i)(?:v|release[-_/]?)?(\\d+(?:\\.\\d+){1,3}(?:[-+._][0-9A-Za-z.-]+)?)",
+    "github_source": "releases",
+    "installed_via": "file",
+    "repo": "ZimengXiong/PancakeSlicer",
+    "tag_regex": "(?i)(?:v|release[-_/]?)?(\\d+(?:\\.\\d+){1,3}(?:[-+._][0-9A-Za-z.-]+)?)"
+  },
   "pangolin": {
     "default_ports": [
       443
